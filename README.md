@@ -61,8 +61,8 @@ A microservices-based job board application built with Spring Boot, Spring Cloud
 ### Clone the Repository
 
 ```sh
-git clone https://github.com/shriyansh2305/job-app-microservices.git
-cd job-app-microservices
+git clone https://github.com/shriyansh2305/job-app.git
+cd job-app
 ```
 
 ### Start Infrastructure (DB, RabbitMQ, Zipkin)
